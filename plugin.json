@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "meddpicc-deal-qualifier-pilot",
+  "version": "0.1.0",
+  "description": "Objectively qualify B2B sales opportunities using explicit evidence and the VeloScale 100-point MEDDPICC scoring rubric.",
+  "author": {
+    "name": "Deepesh Kumar Jain"
+  },
+  "keywords": [
+    "MEDDPICC",
+    "sales",
+    "deal qualification",
+    "pipeline"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "MEDDPICC Deal Qualifier Pilot",
+        "shortDescription": "Evidence-based deal scoring",
+        "longDescription": "Scores B2B sales call transcripts and deal notes against the VeloScale 100-point MEDDPICC rubric. Uses fixed scoring levels, flags missing evidence, classifies deal stages, and generates three next-call discovery questions.",
+        "developerName": "Deepesh Kumar Jain",
+        "category": "Productivity",
+        "capabilities": [],
+        "defaultPrompt": "Evaluate this sales transcript or deal note using the MEDDPICC scoring rubric."
+      }
+    }
+  }
+}
